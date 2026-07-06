@@ -1,16 +1,20 @@
 # Zugangsdaten / lokale Konfiguration
 config.json
 
-# Belege gehören NICHT ins Repo — sie leben in Nextcloud/iCloud
-Buchhaltung/
+# Arbeits- und Belegordner — leben in Nextcloud, gehören NICHT ins Repo
+00_Eingang/
+10_*/
+20_*/
+30_*/
+_Wissen/
+
+# Belegdateien generell
 *.pdf
 *.csv
-!wissen/*.example.*
 
-# Live-Gedächtnis (liegt in Nextcloud, nicht im Repo)
-wissen/zuordnungen.json
-wissen/register.csv
-wissen/gesehen.json
+# Ausnahme: die Beispiel-/Startdateien bleiben versioniert
+!wissen/
+!wissen/*.example.json
 
 # System
 .DS_Store
