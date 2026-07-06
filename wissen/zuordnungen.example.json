@@ -1,0 +1,14 @@
+{
+  "_hinweis": "Gelerntes Gedächtnis: Aussteller -> Mandant. Startet leer und füllt sich mit jeder Bestätigung. Die Live-Version liegt in Nextcloud unter _Wissen/zuordnungen.json.",
+
+  "aussteller_zu_mandant": {
+    "n26": "kampmann"
+  },
+
+  "regeln": [
+    { "enthaelt": "n26",       "mandant": "kampmann", "stempel": "Kontoführung",  "grund": "Kontoführungsgebühr, kein Einzelbeleg nötig" },
+    { "enthaelt": "rundfunk",  "mandant": null,        "stempel": "Kein Beleg",    "grund": "Rundfunkbeitrag" }
+  ],
+
+  "stempel_optionen": ["Privat", "Kontoführung", "Mitgliedschaft", "Eigenbeleg", "Kein Beleg"]
+}

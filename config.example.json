@@ -1,0 +1,36 @@
+{
+  "_hinweis": "Kopiere diese Datei nach config.json und trage deine Werte ein. config.json ist per .gitignore ausgeschlossen (enthält Zugangsdaten).",
+
+  "wurzel": "Buchhaltung",
+  "eingang": "00_Eingang",
+  "wissen_ordner": "_Wissen",
+
+  "mandanten": [
+    { "id": "kampmann", "name": "Kampmann",             "ordner": "10_Kampmann",           "ziel": "datev",     "quartalsweise": true },
+    { "id": "pd",       "name": "Praevention.digital",  "ordner": "20_PraeventionDigital", "ziel": "nextcloud", "quartalsweise": false },
+    { "id": "verein",   "name": "Verein",               "ordner": "30_Verein",             "ziel": "nextcloud", "quartalsweise": false }
+  ],
+
+  "monatsordner": ["01_Januar","02_Februar","03_Maerz","04_April","05_Mai","06_Juni","07_Juli","08_August","09_September","10_Oktober","11_November","12_Dezember"],
+
+  "namensmuster": "{datum}_{aussteller}_{betrag}€.pdf",
+  "datumsfeld_bank": "buchungstag",
+
+  "nextcloud": {
+    "webdav_url": "https://DEINE-NEXTCLOUD/remote.php/dav/files/BENUTZER/",
+    "benutzer": "DEIN_BENUTZER",
+    "app_passwort": "HIER_APP_PASSWORT_EINTRAGEN"
+  },
+
+  "claude": {
+    "modell": "claude-sonnet-4-5",
+    "api_key_quelle": "browser-localstorage-oder-umgebungsvariable"
+  },
+
+  "collmex": {
+    "aktiv": false,
+    "kunden_id": "",
+    "benutzer": "",
+    "passwort": ""
+  }
+}
